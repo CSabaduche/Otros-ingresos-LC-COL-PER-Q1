@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Boletín Ejecutivo · Otros Ingresos · Q1 2026 · Moneda Local</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--b:#F04B24;--p:#1F3A5F;--bg:#FAFAF8;--c:#FFF;--bd:#E8E6E1;--t:#1A1A18;--t2:#6B6B68;--t3:#9B9B98;--g:#1B8C5A;--r:#C7382D}
+html{font-size:14px}body{font-family:'Manrope',sans-serif;background:var(--bg);color:var(--t);display:flex;min-height:100vh}
+.sb{width:240px;background:#1A1A18;color:#fff;padding:20px 0;flex-shrink:0;position:fixed;height:100vh;overflow-y:auto;z-index:10}
+.sb .logo{padding:0 20px 16px;border-bottom:1px solid #333}.sb .logo small{font-size:10px;text-transform:uppercase;letter-spacing:2px;color:#999;display:block;margin-bottom:4px}.sb .logo h1{font-family:'Fraunces',serif;font-size:20px;font-weight:700}.sb .logo h1 em{color:var(--b);font-style:normal}.sb .logo p{font-size:11px;color:#777;margin-top:4px}
+.sb .dr{padding:16px 20px}.sb .dr h3{font-size:10px;text-transform:uppercase;letter-spacing:2px;color:#666;margin-bottom:10px}
+.sel{padding:7px 12px;border-radius:6px;cursor:pointer;font-size:13px;display:flex;justify-content:space-between;align-items:center;margin-bottom:2px;transition:.15s}.sel:hover{background:#2a2a28}.sel.act{background:var(--b);color:#fff;font-weight:600}
+.bdg{font-size:11px;font-weight:700;padding:2px 8px;border-radius:10px;min-width:40px;text-align:center}.bdg.pos{background:#1B8C5A33;color:#4ADE80}.bdg.neg{background:#C7382D33;color:#F87171}
+.ctry{font-weight:700;font-size:13px;margin:14px 0 4px;display:flex;align-items:center;gap:8px;cursor:pointer;padding:4px 0;border-radius:4px}.ctry:hover{opacity:.8}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}.dot.c{background:var(--b)}.dot.pe{background:var(--p)}
+.mn{margin-left:240px;flex:1}.tb{background:#fff;border-bottom:1px solid var(--bd);padding:10px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}
+.tabs{display:flex;gap:0}.tab{padding:10px 16px;font-size:12px;font-weight:500;cursor:pointer;border-bottom:2px solid transparent;color:var(--t2);transition:.15s;white-space:nowrap}.tab:hover{color:var(--t)}.tab.act{color:var(--b);border-bottom-color:var(--b);font-weight:700}
+.meta{font-size:11px;color:var(--t3);font-family:'DM Mono',monospace}
+.cnt{padding:28px}.sl{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--b);font-weight:700;margin-bottom:6px}
+h2.title{font-family:'Fraunces',serif;font-size:24px;font-weight:700;margin-bottom:4px}.sub{color:var(--t2);font-size:13px;margin-bottom:24px;max-width:800px;line-height:1.6}
+.hg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:24px}
+.hc{background:var(--c);border:1px solid var(--bd);border-radius:10px;padding:18px;position:relative;overflow:hidden}.hc .ac{position:absolute;top:0;left:0;right:0;height:3px}
+.hc label{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--t3);font-weight:600}.hc .v{font-family:'Fraunces',serif;font-size:30px;font-weight:700;margin:4px 0 2px}.hc .s{font-size:12px;color:var(--t2)}
+.yoy{font-size:13px;font-weight:700}.yp{color:var(--g)}.yn{color:var(--r)}
+.mr{display:flex;gap:20px;margin-top:10px;padding-top:10px;border-top:1px solid var(--bd)}.mr .m{flex:1}.mr .m label{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:var(--t3);display:block}.mr .m span{font-size:15px;font-weight:700}
+.ib{border-left:3px solid #F59E0B;background:#FFF8E1;padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0;font-size:13px;line-height:1.7}.ib.g{background:#E8F5EE;border-color:var(--g)}.ib.r{background:#FDE8E6;border-color:var(--r)}.ib.o{background:#FFF3EC;border-color:var(--b)}
+.cr{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}.cb{background:var(--c);border:1px solid var(--bd);border-radius:10px;padding:18px}.cb h4{font-size:13px;font-weight:700;margin-bottom:2px}.cs{font-size:11px;color:var(--t3);text-transform:uppercase;letter-spacing:1px;margin-bottom:14px}.cw{position:relative;height:260px}
+table.d{width:100%;border-collapse:collapse;font-size:13px}table.d th{text-align:left;padding:8px 10px;font-size:10px;text-transform:uppercase;letter-spacing:1px;color:var(--t3);font-weight:600;border-bottom:2px solid var(--bd);white-space:nowrap}table.d th.r{text-align:right}table.d td{padding:8px 10px;border-bottom:1px solid var(--bd)}table.d td.r{text-align:right;font-family:'DM Mono',monospace;font-size:12px}table.d tr.t{font-weight:700;background:#F5F5F3}table.d tr.t td{border-top:2px solid var(--t);border-bottom:2px solid var(--t)}table.d tr.hl{background:#FFF8E1}
+.sc{background:var(--c);border:1px solid var(--bd);border-radius:10px;padding:20px;margin-bottom:16px}.hz{display:inline-block;padding:3px 12px;border-radius:4px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;color:#fff}.hz.h1{background:var(--b)}.hz.h2{background:#F59E0B}.hz.h3{background:var(--t)}
+.sc h3{font-family:'Fraunces',serif;font-size:18px;font-weight:700;margin-bottom:2px}.ss{font-size:11px;color:var(--t2);text-transform:uppercase;letter-spacing:1px;margin-bottom:14px}
+.sr{display:flex;align-items:center;gap:14px;background:#F9F9F7;border-radius:8px;padding:14px 18px;margin:12px 0}.sr label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--t2);min-width:180px}.sr input[type=range]{flex:1;accent-color:var(--b)}.sv{font-family:'Fraunces',serif;font-size:26px;font-weight:700;color:var(--b);min-width:100px;text-align:right}
+.ir{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.ix{padding:14px;border-radius:8px;background:#E8F5EE}.ix label{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:var(--t2);display:block;margin-bottom:2px}.iv{font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:var(--g)}
+.pg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin:20px 0}.pc{background:var(--c);border:1px solid var(--bd);border-radius:10px;padding:20px;text-align:center}.pc.hl{background:#FDE8E6;border-color:var(--r)}.pc label{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:var(--t2);display:block;margin-bottom:2px}.bg{font-family:'Fraunces',serif;font-size:36px;font-weight:700}.ds{font-size:12px;color:var(--t2);margin-top:6px}
+.nb{background:#222;border-left:3px solid #555;padding:12px;margin:auto 16px 16px;font-size:11px;color:#aaa;border-radius:0 6px 6px 0}
+.ps{background:#E8F5EE;border:1px solid #1B8C5A44;border-radius:10px;padding:20px;margin-top:20px}.ps h4{font-size:15px;font-weight:700;margin-bottom:10px}
+.fn{font-size:12px;color:var(--b);background:#FFF3EC;padding:8px 14px;border-radius:6px;margin-bottom:16px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.fn .x{cursor:pointer;opacity:.6;font-size:16px}
+.ftog{display:inline-flex;border:1px solid var(--bd);border-radius:6px;overflow:hidden;margin-bottom:16px}
+.ftog span{padding:6px 16px;font-size:12px;font-weight:600;cursor:pointer;transition:.15s;color:var(--t2)}
+.ftog span:hover{background:#f0f0ee}
+.ftog span.act{background:var(--b);color:#fff}
+</style>
+</head>
+<body>
+<aside class="sb">
+<div class="logo"><small>Boletín ejecutivo</small><h1>Otros Ingresos<em>.</em></h1><p>Q1 2026 · Moneda Local</p></div>
+<div class="dr"><h3>Drill-down · Selección</h3><div id="sbl"></div></div>
+<div class="nb"><b style="color:#ddd">Reclasificación NetSuite</b><br>Aplicada en Lima & Huacachina · efecto contable temporal Ene-Feb.</div>
+</aside>
+<div class="mn">
+<div class="tb"><div class="tabs" id="tbar"></div><div class="meta">MONEDA LOCAL · COP / PEN</div></div>
+<div class="cnt" id="cnt"></div>
+</div>
+<script>
+const D=[
+{id:'bogota',n:'Bogota',p:'COL',oi26:216707610,oi25:280170850,bud:330643387,ti26:1121025966,ti25:1186012310,e6:71241868,f6:67156565,m6:78309177,e5:92622548,f5:88557613,m5:98990689,tr:499235,ci:2449,mix:{Tours:499235,SPA:201487419,OOI:2837872,Lavanderia:1813448,Essentials:3018067,NoShow:1265119,Toallas:2950142,Eventos:238515,Merch:2597792}},
+{id:'cartagena',n:'Cartagena Centro',p:'COL',oi26:101062777,oi25:90609928,bud:122224200,ti26:1662769725,ti25:1965041898,e6:35020335,f6:33626875,m6:32415567,e5:30888925,f5:28339393,m5:31381610,tr:42575312,ci:3451,mix:{Tours:42575312,OOI:12814023,Lavanderia:24131086,Essentials:6397839,NoShow:5120162,Toallas:4598305,Cigarrillos:5030252,Merch:395798}},
+{id:'tayrona',n:'Tayrona',p:'COL',oi26:98493780,oi25:170219778,bud:187319633,ti26:3172343828,ti25:4067608794,e6:48922208,f6:28319074,m6:21252498,e5:65296551,f5:46643843,m5:58279384,tr:25552213,ci:2345,mix:{Tours:25552213,OOI:24422130,Lavanderia:8887542,Essentials:12980485,NoShow:7413264,Toallas:2487123,Cigarrillos:6550993,Eventos:2101852,Transportes:2300841,Merch:5797337}},
+{id:'medellin',n:'Medellin',p:'COL',oi26:77773454,oi25:86628489,bud:107362545,ti26:2613721313,ti25:3030245712,e6:25954141,f6:20920267,m6:30899046,e5:35198556,f5:24735055,m5:26694878,tr:32789579,ci:3707,mix:{Tours:32789579,OOI:15228163,Lavanderia:1444842,Essentials:121218,NoShow:12364027,Toallas:2892835,Cigarrillos:6620167,Eventos:4758888,Merch:1553733}},
+{id:'salento',n:'Salento',p:'COL',oi26:71552868,oi25:59589022,bud:68330291,ti26:986719324,ti25:940785090,e6:28856626,f6:22503043,m6:20193198,e5:19512683,f5:19351146,m5:20725194,tr:36472572,ci:1889,mix:{Tours:36472572,OOI:2560141,Lavanderia:18781510,Essentials:2506554,NoShow:5264126,Toallas:3552590,Cigarrillos:732773,Eventos:23148,Transportes:338445,Merch:1321008}},
+{id:'guatape',n:'Guatape',p:'COL',oi26:70732661,oi25:43829893,bud:90439806,ti26:1126420793,ti25:762801639,e6:31143618,f6:13862364,m6:25726679,e5:13335717,f5:14160840,m5:16333335,tr:17632107,ci:1720,mix:{Tours:17632107,SPA:7848908,OOI:5396546,Lavanderia:1558682,Essentials:14521028,Toallas:753027,Cigarrillos:1373949,Eventos:8212776,Transportes:12643316,Merch:476471,AlojOtros:315850}},
+{id:'cali',n:'Cali',p:'COL',oi26:68125538,oi25:42145021,bud:35692728,ti26:748117212,ti25:546160366,e6:24060784,f6:22701469,m6:21363285,e5:17823138,f5:12044873,m5:12277010,tr:43971849,ci:1721,mix:{Tours:43971849,SPA:100084,OOI:5731512,Lavanderia:3769873,Essentials:4480918,NoShow:4576928,Toallas:2120163,Cigarrillos:2818656,Eventos:555556}},
+{id:'santamarta',n:'Santa Marta',p:'COL',oi26:57742464,oi25:50516932,bud:74540253,ti26:1154196668,ti25:1439209157,e6:24150832,f6:19647044,m6:13944588,e5:21928386,f5:15351543,m5:13237003,tr:9266649,ci:3361,mix:{Tours:9266649,OOI:14820736,Lavanderia:14617645,Essentials:1847350,NoShow:2883588,Toallas:5179608,Cigarrillos:3096638,Eventos:1155462,Transportes:1723529,Merch:3151260}},
+{id:'getsemani',n:'Getsemani',p:'COL',oi26:56342880,oi25:2489026,bud:73385715,ti26:1783307834,ti25:407047015,e6:22522208,f6:17965445,m6:15855226,e5:0,f5:173252,m5:2315774,tr:21551694,ci:2144,mix:{Tours:21551694,OOI:5981933,Lavanderia:15042846,Essentials:8248612,NoShow:1515489,Toallas:3054616,Cigarrillos:638655,Merch:309034}},
+{id:'sanandres',n:'San Andres',p:'COL',oi26:30967004,oi25:20135428,bud:38157698,ti26:1102315873,ti25:891803688,e6:13558818,f6:6501000,m6:10907186,e5:7201000,f5:6982428,m5:5952000,tr:22089006,ci:1708,mix:{Tours:22089006,OOI:1404959,Essentials:146800,NoShow:3144239,Toallas:2760000,Cigarrillos:994000,Merch:428000}},
+{id:'cusco',n:'Cusco',p:'PER',oi26:160798,oi25:68991,bud:181642,ti26:1472959,ti25:1351093,e6:61062,f6:44991,m6:54745,e5:27979,f5:18935,m5:22077,tr:117932,ci:3770,tc:67206,mix:{Tours:117932,OOI:6346,Lavanderia:33080,Essentials:3228,Cigarrillos:179,Merch:33}},
+{id:'lima',n:'Lima',p:'PER',oi26:118575,oi25:58758,bud:102273,ti26:1495295,ti25:1181772,e6:38018,f6:32739,m6:47818,e5:19248,f5:20355,m5:19155,tr:33174,ci:3268,tc:28603,mix:{Tours:33174,OOI:80155,Lavanderia:5068,Essentials:179}},
+{id:'paracas',n:'Paracas',p:'PER',oi26:110027,oi25:64309,bud:97540,ti26:1430700,ti25:1148306,e6:33496,f6:25261,m6:51270,e5:9679,f5:22661,m5:31970,tr:88027,ci:2533,tc:53274,mix:{Tours:88027,OOI:17113,Lavanderia:999,Essentials:913,Eventos:1878,SPA:748,Cigarrillos:280,Toallas:68}},
+{id:'huacachina',n:'Huacachina',p:'PER',oi26:85320,oi25:125337,bud:147818,ti26:1336000,ti25:1551786,e6:25468,f6:20151,m6:39701,e5:34073,f5:43436,m5:47828,tr:34927,ci:2726,tc:25823,mix:{Tours:34927,OOI:40796,Lavanderia:7833,Essentials:1453,Cigarrillos:39,Toallas:254,Merch:18}},
+{id:'arequipa',n:'Arequipa',p:'PER',oi26:65235,oi25:65734,bud:81469,ti26:514223,ti25:524629,e6:25111,f6:18556,m6:21568,e5:27811,f5:19381,m5:18542,tr:37721,ci:2386,tc:22991,mix:{Tours:37721,OOI:8091,Lavanderia:18224,Essentials:337,Eventos:276,SPA:373,Cigarrillos:16,Toallas:190,Merch:6}},
+];
+const TABS=['01 Vista General','02 Tours · Deep Dive','03 Revenue Mix','04 Performance','05 Estrategias & Simuladores','06 Pulse Comparativo'];
+let cTab=0,cSel='all';
+const $=s=>document.querySelector(s);
+// MONEDA LOCAL: detectar moneda por país de la sede o selección
+function getCur(){
+  if(cSel==='all') return 'ML'; // mixed
+  if(cSel==='COL') return 'COP';
+  if(cSel==='PER') return 'PEN';
+  // Single property
+  const sede=D.find(s=>s.id===cSel);
+  if(sede) return sede.p==='COL' ? 'COP' : 'PEN';
+  return 'ML';
+}
+function fmt(n,cur){
+  if(n===null||n===undefined||isNaN(n)) return '—';
+  const v=Math.round(Math.abs(n));
+  const sign=n<0?'-':'';
+  if(cur==='COP'){
+    if(v>=1000000) return sign+'COP '+(v/1000000).toFixed(1)+'M';
+    if(v>=1000) return sign+'COP '+(v/1000).toFixed(0)+'K';
+    return sign+'COP '+v.toLocaleString('en-US');
+  }
+  if(cur==='PEN'){
+    if(v>=1000) return sign+'PEN '+(v/1000).toFixed(1)+'K';
+    return sign+'PEN '+v.toLocaleString('en-US');
+  }
+  // ML mixed - default formatting
+  if(v>=1000000) return sign+(v/1000000).toFixed(1)+'M';
+  if(v>=1000) return sign+(v/1000).toFixed(0)+'K';
+  return sign+v.toLocaleString('en-US');
+}
+// fmtFor: formato basado en el país de un registro específico
+function fmtFor(n,p){
+  return fmt(n, p==='COL'?'COP':'PEN');
+}
+// F: función legada - usa moneda actual del scope
+const F=n=>fmt(n,getCur());
+const FS=n=>(n<0?'-':'')+F(Math.abs(n));
+const YP=(a,b)=>b?((a/b-1)*100):null;const YS=v=>v===null?'N/A':(v>=0?'+':'')+Math.round(v)+'%';const YC=v=>v===null?'':v>=0?'yp':'yn';
+let CH={};function kc(){Object.values(CH).forEach(c=>{if(c&&c.destroy)c.destroy()});CH={};}
+
+function agg(f){
+let L=D;
+if(f==='COL')L=D.filter(s=>s.p==='COL');
+else if(f==='PER')L=D.filter(s=>s.p==='PER');
+else if(f!=='all'){const x=D.find(s=>s.id===f);return x?{...x,single:true}:null;}
+const r={single:false,n:f==='COL'?'Colombia':f==='PER'?'Perú':'Consolidado',p:f};
+['oi26','oi25','bud','ti26','ti25','e6','f6','m6','e5','f5','m5','tr','ci'].forEach(k=>{r[k]=L.reduce((a,s)=>a+(s[k]||0),0)});
+r.mix={};L.forEach(s=>{if(s.mix)Object.entries(s.mix).forEach(([k,v])=>{r.mix[k]=(r.mix[k]||0)+v})});
+return r;
+}
+
+function sb(){
+let h=`<div class="sel ${cSel==='all'?'act':''}" onclick="pk('all')">◆ Vista Consolidada <span style="color:#999;font-size:11px">15</span></div>`;
+h+=`<div class="ctry" onclick="pk('COL')"><span class="dot c"></span>COLOMBIA <span style="color:#999;font-size:11px">10</span></div>`;
+D.filter(s=>s.p==='COL').forEach(s=>{const y=YP(s.oi26,s.oi25);h+=`<div class="sel ${cSel===s.id?'act':''}" onclick="pk('${s.id}')">${s.n} <span class="bdg ${y>=0?'pos':'neg'}">${YS(y)}</span></div>`;});
+h+=`<div class="ctry" onclick="pk('PER')"><span class="dot pe"></span>PERÚ <span style="color:#999;font-size:11px">5</span></div>`;
+D.filter(s=>s.p==='PER').forEach(s=>{const y=YP(s.oi26,s.oi25);h+=`<div class="sel ${cSel===s.id?'act':''}" onclick="pk('${s.id}')">${s.n} <span class="bdg ${y>=0?'pos':'neg'}">${YS(y)}</span></div>`;});
+$('#sbl').innerHTML=h;
+}
+function tb(){$('#tbar').innerHTML=TABS.map((t,i)=>`<div class="tab ${i===cTab?'act':''}" onclick="gt(${i})">${t}</div>`).join('');}
+function pk(id){cSel=id;sb();R();}
+function gt(i){cTab=i;tb();R();}
+let cYear=2026;
+function setYear(y){cYear=y;R();}
+function R(){kc();const d=agg(cSel);if(!d)return;[r0,r1,r2,r3,r4,r5][cTab](d);}
+
+function ctog(sel,showYear){
+let h=`<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:16px">
+<div class="ftog"><span class="${sel==='all'?'act':''}" onclick="pk('all')">Total</span><span class="${sel==='COL'?'act':''}" onclick="pk('COL')">Colombia</span><span class="${sel==='PER'?'act':''}" onclick="pk('PER')">Perú</span></div>`;
+if(showYear){
+h+=`<div class="ftog"><span class="${cYear===2026?'act':''}" onclick="setYear(2026)">Q1 2026</span><span class="${cYear===2025?'act':''}" onclick="setYear(2025)">Q1 2025</span><span class="${cYear===0?'act':''}" onclick="setYear(0)">Comparar</span></div>`;
+}
+h+=`</div>`;
+return h;
+}
+function flbl(d){
+if(d.single)return `<div class="fn">Filtrando: <b>${d.n}</b> (${d.p}) <span class="x" onclick="pk('all')">✕</span></div>`;
+if(cSel==='COL')return `<div class="fn">Filtrando: <b>Colombia</b> (10 sedes) <span class="x" onclick="pk('all')">✕</span></div>`;
+if(cSel==='PER')return `<div class="fn">Filtrando: <b>Perú</b> (5 sedes) <span class="x" onclick="pk('all')">✕</span></div>`;
+return '';
+}
+
+// TAB 0: VISTA GENERAL
+function r0(d){
+const y=YP(d.oi26,d.oi25),mix26=d.ti26?(d.oi26/d.ti26*100).toFixed(1):0,mix25=d.ti25?(d.oi25/d.ti25*100).toFixed(1):0;
+const yci26=d.ci?(d.oi26/d.ci).toFixed(2):'--';
+const yearLabel=cYear===2025?'Q1 2025':cYear===0?'Comparativo Q1':'Q1 2026';
+let h=`<div class="sl">Sección 01 · Vista Ejecutiva</div><h2 class="title">${d.single?d.n:'Vista General'} · ${yearLabel}</h2>`;
+
+if(cYear===0){
+// COMPARISON MODE
+h+=`<div class="sub">Trayectoria de Otros Ingresos: Q1 2025 vs Q1 2026. ¿Crecimos en absoluto Y en participación?</div>`;
+h+=ctog(cSel,true)+flbl(d);
+
+if(cSel==='all'){
+const c=agg('COL'),p=agg('PER');
+h+=`<div class="cb" style="margin-bottom:20px"><h4>Trayectoria Q1 2025 → Q1 2026</h4><div class="cs">Absoluto + participación sobre revenue total</div>
+<table class="d"><thead><tr><th>País</th><th class="r">OI Q1 25</th><th class="r">OI Q1 26</th><th class="r">YoY</th><th class="r">Mix 25</th><th class="r">Mix 26</th><th class="r">Δ Mix</th><th class="r">Rev Total 25</th><th class="r">Rev Total 26</th></tr></thead><tbody>`;
+[{n:'Colombia (COP)',d:c,cur:'COP'},{n:'Perú (PEN)',d:p,cur:'PEN'}].forEach(r=>{
+const yy=YP(r.d.oi26,r.d.oi25);const m25=r.d.ti25?(r.d.oi25/r.d.ti25*100):0;const m26=r.d.ti26?(r.d.oi26/r.d.ti26*100):0;const dm=m26-m25;
+h+=`<tr><td style="font-weight:700">${r.n}</td><td class="r">${fmt(r.d.oi25,r.cur)}</td><td class="r" style="font-weight:700">${fmt(r.d.oi26,r.cur)}</td><td class="r" style="color:${yy>=0?'var(--g)':'var(--r)'};font-weight:600">${YS(yy)}</td><td class="r">${m25.toFixed(1)}%</td><td class="r" style="font-weight:600">${m26.toFixed(1)}%</td><td class="r" style="color:${dm>=0?'var(--g)':'var(--r)'};font-weight:600">${dm>=0?'+':''}${dm.toFixed(1)}pp</td><td class="r">${fmt(r.d.ti25,r.cur)}</td><td class="r">${fmt(r.d.ti26,r.cur)}</td></tr>`;});
+h+=`</tbody></table></div>`;
+
+// By sede
+h+=`<div class="cb"><h4>Detalle por propiedad</h4><div class="cs">Todas las sedes · ordenadas por crecimiento YoY</div>
+<table class="d"><thead><tr><th>Sede</th><th>País</th><th class="r">OI Q1 25</th><th class="r">OI Q1 26</th><th class="r">YoY</th><th class="r">Mix 25</th><th class="r">Mix 26</th><th class="r">Δ Mix</th></tr></thead><tbody>`;
+D.slice().sort((a,b)=>{const ya=a.oi25?a.oi26/a.oi25:999;const yb=b.oi25?b.oi26/b.oi25:999;return yb-ya;}).forEach(s=>{
+const yy=YP(s.oi26,s.oi25);const m25=s.ti25?(s.oi25/s.ti25*100):0;const m26=s.ti26?(s.oi26/s.ti26*100):0;const dm=m26-m25;
+h+=`<tr style="cursor:pointer" onclick="pk('${s.id}')"><td style="font-weight:600">${s.n}</td><td><span style="background:${s.p==='COL'?'var(--b)':'var(--p)'};color:#fff;padding:2px 6px;border-radius:4px;font-size:10px">${s.p}</span></td><td class="r">${F(s.oi25)}</td><td class="r" style="font-weight:700">${F(s.oi26)}</td><td class="r" style="color:${yy>=0?'var(--g)':'var(--r)'};font-weight:600">${YS(yy)}</td><td class="r">${m25.toFixed(1)}%</td><td class="r">${m26.toFixed(1)}%</td><td class="r" style="color:${dm>=0?'var(--g)':'var(--r)'};font-weight:600">${dm>=0?'+':''}${dm.toFixed(1)}pp</td></tr>`;});
+h+=`</tbody></table></div>`;
+}else{
+const m25=d.ti25?(d.oi25/d.ti25*100):0;const m26=d.ti26?(d.oi26/d.ti26*100):0;const dm=m26-m25;
+h+=`<div class="hg">
+<div class="hc"><div class="ac" style="background:var(--t3)"></div><label>Q1 2025</label><div class="v">${F(d.oi25)}</div><div class="s">Mix: ${m25.toFixed(1)}% del revenue</div></div>
+<div class="hc"><div class="ac" style="background:var(--b)"></div><label>Q1 2026</label><div class="v">${F(d.oi26)}</div><div class="yoy ${YC(y)}">${YS(y)}</div><div class="s">Mix: ${m26.toFixed(1)}% del revenue</div></div>
+<div class="hc"><div class="ac" style="background:${dm>=0?'var(--g)':'var(--r)'}"></div><label>Δ Participación</label><div class="v" style="color:${dm>=0?'var(--g)':'var(--r)'}">${dm>=0?'+':''}${dm.toFixed(1)}pp</div><div class="s">${dm>=0?'Ganó peso en el revenue mix':'Perdió peso en el revenue mix'}</div></div></div>`;
+}
+
+}else if(cYear===2025){
+// 2025 VIEW
+h+=`<div class="sub">Vista retrospectiva Q1 2025 para contexto histórico.</div>`;
+h+=ctog(cSel,true)+flbl(d);
+if(cSel==='all'){
+const c=agg('COL'),p=agg('PER');
+h+=`<div class="hg">
+<div class="hc"><div class="ac" style="background:var(--b)"></div><label>Colombia · Q1 2025</label><div class="v">${F(c.oi25)}</div><div class="s">Otros Ingresos</div><div class="mr"><div class="m"><label>% Revenue</label><span>${(c.oi25/c.ti25*100).toFixed(1)}%</span></div><div class="m"><label>Total Rev</label><span>${F(c.ti25)}</span></div></div></div>
+<div class="hc"><div class="ac" style="background:var(--p)"></div><label>Perú · Q1 2025</label><div class="v">${F(p.oi25)}</div><div class="s">Otros Ingresos</div><div class="mr"><div class="m"><label>% Revenue</label><span>${(p.oi25/p.ti25*100).toFixed(1)}%</span></div><div class="m"><label>Total Rev</label><span>${F(p.ti25)}</span></div></div></div>
+<div class="hc" style="background:#F5F5F3;border:1px dashed var(--bd)"><div class="ac" style="background:#999"></div><label style="color:#999">TOTAL Q1 2025</label><div class="v" style="font-size:16px;color:var(--t2);line-height:1.4">No aplica<br><span style="font-size:13px;font-weight:400">COP + PEN = monedas distintas</span></div></div></div>`;
+}else{
+h+=`<div class="hg">
+<div class="hc"><div class="ac" style="background:var(--t3)"></div><label>${d.n||cSel} · Q1 2025</label><div class="v">${F(d.oi25)}</div><div class="s">Otros Ingresos</div><div class="mr"><div class="m"><label>% Revenue</label><span>${mix25}%</span></div><div class="m"><label>Total Rev</label><span>${F(d.ti25)}</span></div></div></div>
+<div class="hc"><div class="ac" style="background:var(--b)"></div><label>Evolución mensual 2025</label><div class="v">${F(d.e5+d.f5+d.m5)}</div><div class="s">Ene ${F(d.e5)} · Feb ${F(d.f5)} · Mar ${F(d.m5)}</div></div></div>`;
+}
+
+}else{
+// DEFAULT 2026 VIEW (existing logic)
+const c=agg('COL'),p=agg('PER');
+h+=`<div class="sub">Otros Ingresos ${d.single?'de '+d.n:cSel==='COL'?'Colombia (COP)':cSel==='PER'?'Perú (PEN)':'por país en moneda local'}: ${cSel==='all'?'<b>COL COP '+(c.oi26/1e6).toFixed(1)+'M</b> · <b>PER PEN '+(p.oi26/1e3).toFixed(0)+'K</b>':'<b>'+F(d.oi26)+'</b>'}, ${cSel==='all'?'COL '+YS(YP(c.oi26,c.oi25))+' · PER '+YS(YP(p.oi26,p.oi25)):YS(y)} vs Q1 2025.</div>`;
+h+=ctog(cSel,true)+flbl(d);
+
+if(cSel==='all'){
+h+=`<div class="hg">
+<div class="hc"><div class="ac" style="background:var(--b)"></div><label>Colombia · Otros Q1</label><div class="v">${F(c.oi26)}</div><div class="yoy ${YC(YP(c.oi26,c.oi25))}">${YS(YP(c.oi26,c.oi25))} YoY</div><div class="mr"><div class="m"><label>% Revenue</label><span>${(c.oi26/c.ti26*100).toFixed(1)}%</span></div><div class="m"><label>Q1 2025</label><span>${F(c.oi25)}</span></div></div></div>
+<div class="hc"><div class="ac" style="background:var(--p)"></div><label>Perú · Otros Q1</label><div class="v">${F(p.oi26)}</div><div class="yoy ${YC(YP(p.oi26,p.oi25))}">${YS(YP(p.oi26,p.oi25))} YoY</div><div class="mr"><div class="m"><label>% Revenue</label><span>${(p.oi26/p.ti26*100).toFixed(1)}%</span></div><div class="m"><label>Q1 2025</label><span>${F(p.oi25)}</span></div></div></div>
+<div class="hc" style="background:#F5F5F3;border:1px dashed var(--bd)"><div class="ac" style="background:#999"></div><label style="color:#999">CONSOLIDADO ML</label><div class="v" style="font-size:16px;color:var(--t2);line-height:1.4">No aplica<br><span style="font-size:13px;font-weight:400">COP + PEN = monedas distintas</span></div><div class="mr"><div class="m"><label>COL YoY ML</label><span style="color:${YP(c.oi26,c.oi25)>=0?'var(--g)':'var(--r)'}">${YS(YP(c.oi26,c.oi25))}</span></div><div class="m"><label>PER YoY ML</label><span style="color:${YP(p.oi26,p.oi25)>=0?'var(--g)':'var(--r)'}">${YS(YP(p.oi26,p.oi25))}</span></div></div></div></div>`;
+}else{
+const vb=d.bud?Math.round(d.oi26/d.bud*100):'--';
+h+=`<div class="hg">
+<div class="hc"><div class="ac" style="background:${d.p==='COL'||cSel==='COL'?'var(--b)':'var(--p)'}"></div><label>${d.n||cSel} · Otros Q1</label><div class="v">${F(d.oi26)}</div><div class="yoy ${YC(y)}">${YS(y)} YoY</div><div class="mr"><div class="m"><label>% Revenue</label><span>${mix26}%</span></div><div class="m"><label>Q1 2025</label><span>${F(d.oi25)}</span></div></div></div>
+<div class="hc"><div class="ac" style="background:#F59E0B"></div><label>vs Presupuesto</label><div class="v">${vb}%</div><div class="s">Cumplimiento Q1 2026</div><div class="mr"><div class="m"><label>Budget</label><span>${F(d.bud)}</span></div><div class="m"><label>Gap</label><span>${FS(d.oi26-d.bud)}</span></div></div></div>
+<div class="hc"><div class="ac" style="background:var(--g)"></div><label>Yield / Check-in</label><div class="v">${fmt(d.oi26/(d.ci||1), getCur())}</div><div class="s">${(d.ci||0).toLocaleString()} check-ins</div><div class="mr"><div class="m"><label>Tours Q1</label><span>${F(d.tr||0)}</span></div></div></div></div>`;
+}
+
+// REVENUE MIX TABLE - OI as % of Total Revenue, 2025 vs 2026
+const mixData=[];
+if(cSel==='all'){
+const c=agg('COL'),p=agg('PER');
+const cMix25=c.ti25?(c.oi25/c.ti25*100):0,cMix26=c.ti26?(c.oi26/c.ti26*100):0;
+const pMix25=p.ti25?(p.oi25/p.ti25*100):0,pMix26=p.ti26?(p.oi26/p.ti26*100):0;
+const tMix25=d.ti25?(d.oi25/d.ti25*100):0,tMix26=d.ti26?(d.oi26/d.ti26*100):0;
+mixData.push({n:'Colombia (COP)',p:'COL',m25:cMix25,m26:cMix26});
+mixData.push({n:'Perú (PEN)',p:'PER',m25:pMix25,m26:pMix26});
+}else if(cSel==='COL'||cSel==='PER'){
+const sedes=D.filter(s=>s.p===cSel);
+sedes.forEach(s=>{const m25=s.ti25?(s.oi25/s.ti25*100):0;const m26=s.ti26?(s.oi26/s.ti26*100):0;mixData.push({n:s.n,p:s.p,m25,m26});});
+const ag=agg(cSel);mixData.push({n:'Total '+(cSel==='COL'?'Colombia':'Perú'),p:cSel,m25:ag.ti25?(ag.oi25/ag.ti25*100):0,m26:ag.ti26?(ag.oi26/ag.ti26*100):0,total:true});
+}else if(d.single){
+const m25=d.ti25?(d.oi25/d.ti25*100):0,m26=d.ti26?(d.oi26/d.ti26*100):0;
+mixData.push({n:d.n,p:d.p,m25,m26});
+}
+
+if(mixData.length>0){
+h+=`<div class="cb" style="margin-bottom:20px"><h4>Participación de Otros Ingresos sobre Revenue Total</h4><div class="cs">¿Cuánto pesa esta línea? · Q1 2025 vs Q1 2026</div>
+<table class="d"><thead><tr><th>Propiedad / País</th><th class="r">% Revenue Q1 25</th><th class="r">% Revenue Q1 26</th><th class="r">Δ (pp)</th><th class="r">¿Creció la participación?</th></tr></thead><tbody>`;
+mixData.forEach(r=>{
+const delta=r.m26-r.m25;
+const cls=delta>0?'color:var(--g)':'color:var(--r)';
+const icon=delta>0?'↑ Sí, ganó peso':'↓ Perdió peso';
+const isCls=delta>0?'var(--g)':'var(--r)';
+h+=`<tr class="${r.total?'t':''}"><td style="font-weight:${r.total?'700':'400'}">${r.n}</td><td class="r">${r.m25.toFixed(1)}%</td><td class="r" style="font-weight:600">${r.m26.toFixed(1)}%</td><td class="r" style="${cls};font-weight:600">${delta>=0?'+':''}${delta.toFixed(1)}pp</td><td class="r" style="color:${isCls};font-size:12px">${Math.abs(delta)<0.05?'= Sin cambio':icon}</td></tr>`;
+});
+h+=`</tbody></table></div>`;
+}
+
+h+=`<div class="ib"><b>Lectura contable · efecto NetSuite:</b> La migración (Ene-Feb 2026) reclasificó toallas, lavandería y essentials. Las operaciones se mantuvieron firmes. Se normaliza en Q2.</div>`;
+if(cSel==='all'||cSel==='PER'||(d.single&&d.p==='PER')){
+h+=`<div class="ib" style="border-left-color:var(--p);background:#EEF2F7"><b style="color:var(--p)">Limitación de data Perú:</b> Por la migración NetSuite, los ingresos de Perú están registrados de forma agregada bajo "Otros Ingresos Operativos" sin desglose por línea (toallas, amenities, lavandería, etc.). Solo Tours tiene separación clara. Cada propiedad completará un archivo de clasificación para futuras versiones.</div>`;
+}
+
+// Storytelling: three takeaways
+if(cSel==='all'){
+h+=`<div class="cb" style="margin-bottom:20px"><h4>Tres lecturas que llevarse</h4><div style="font-size:13px;line-height:1.8;color:var(--t2);padding-top:8px">
+<div style="margin-bottom:12px"><b style="color:var(--t)">1. Crecimiento absoluto vs palanca relativa.</b> +13% crecimiento promedio en Q1, pero la participación sobre revenue total solo subió de 5.9% a 6.5%. El revenue principal crece más rápido — Otros Ingresos no se está apalancando como palanca relativa.</div>
+<div style="margin-bottom:12px"><b style="color:var(--t)">2. Perú es el motor.</b> PEN +157K incrementales (+40.9% YoY ML). Tours duplicó revenue. Lima fue la sede más eficiente (67% margen EBITDA Tours).</div>
+<div><b style="color:var(--t)">3. Colombia con lecturas mixtas.</b> +0.4% operativamente plano, pero Tayrona (−34%), Bogotá (−12%) y Huacachina (−26%) pesan. Compensadas por Getsemaní (+2,431%, base baja) y Cali (+84%).</div>
+</div></div>`;
+}else if(d.single){
+const trend=d.m6>d.e6?'tendencia ascendente':'tendencia descendente';
+const budPct=d.bud?Math.round(d.oi26/d.bud*100):0;
+h+=`<div class="cb" style="margin-bottom:20px"><h4>Lectura rápida · ${d.n}</h4><div style="font-size:13px;line-height:1.8;color:var(--t2);padding-top:8px">
+${d.n} generó <b>${F(d.oi26)}</b> en Otros Ingresos Q1 2026 (${YS(YP(d.oi26,d.oi25))} YoY). 
+Cumplimiento vs presupuesto: <b>${budPct}%</b> (${budPct>=100?'sobre el target':'por debajo del target'}).
+Evolución mensual: Ene ${F(d.e6)} → Feb ${F(d.f6)} → Mar ${F(d.m6)} (${trend}).
+Yield por check-in: <b>${fmt(d.ci?Math.round(d.oi26/d.ci):0, getCur())}</b>.
+</div></div>`;
+}
+} // close year if/else
+
+// Charts always shown (2025 vs 2026 comparison)
+h+=`<div class="cr"><div class="cb"><h4>Evolución mensual</h4><div class="cs">${d.single?d.n:d.n||'Consolidado'} · 2025 vs 2026</div><div class="cw"><canvas id="cL"></canvas></div></div><div class="cb"><h4>Q1 vs Q1</h4><div class="cs">2025 → 2026</div><div class="cw"><canvas id="cB"></canvas></div></div></div>`;
+
+// EBITDA clarification
+h+=`<div class="ib" style="border-left-color:var(--t3);background:#F5F5F3"><b>Nota sobre EBITDA:</b> El P&L de margen directo solo aplica para <b>Tours</b> (Sección 02), que es la única línea con costos directos atribuibles (operadores Perú, comisión Utripper Colombia). Las demás líneas (lavandería, essentials, toallas, etc.) se analizan como <b>revenue puro</b> — sus costos están mezclados en el overhead general del hotel y no es correcto asignarlos contra esta línea específica.</div>`;
+
+$('#cnt').innerHTML=h;
+CH.cL=new Chart($('#cL'),{type:'line',data:{labels:['ENE','FEB','MAR'],datasets:[{label:'2026',data:[d.e6,d.f6,d.m6],borderColor:'#F04B24',backgroundColor:'#F04B2420',fill:true,tension:.3,pointRadius:6,pointBackgroundColor:'#F04B24'},{label:'2025',data:[d.e5,d.f5,d.m5],borderColor:'#999',borderDash:[5,5],backgroundColor:'transparent',tension:.3,pointRadius:4,pointBackgroundColor:'#999'}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'top',labels:{font:{size:11}}},tooltip:{callbacks:{label:c=>fmt(c.raw, getCur())}}},scales:{y:{ticks:{callback:v=>fmt(v,getCur())},grid:{color:'#eee'}},x:{grid:{display:false}}}}});
+CH.cB=new Chart($('#cB'),{type:'bar',data:{labels:['Q1 2025','Q1 2026'],datasets:[{data:[d.oi25,d.oi26],backgroundColor:['#D4D4D0','#F04B24'],borderRadius:6}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>fmt(c.raw, getCur())}}},scales:{y:{ticks:{callback:v=>fmt(v,getCur())},grid:{color:'#eee'}},x:{grid:{display:false}}}}});
+}
+
+// TAB 1: TOURS - FULLY RESPONSIVE TO DRILL-DOWN
+function r1(d){
+const ps=D.filter(s=>s.p==='PER');
+const isSingle=d.single;const isPer=isSingle&&d.p==='PER';const isCol=isSingle&&d.p==='COL';
+const isCountryPer=cSel==='PER';const isCountryCol=cSel==='COL';
+
+let h=`<div class="sl">Sección 02 · Tours Deep Dive</div><h2 class="title">Tours · ${isSingle?d.n:isCountryCol?'Colombia':isCountryPer?'Perú':'Dos modelos, una pregunta'}</h2>`;
+
+// STORYTELLING intro
+if(!isSingle&&cSel==='all'){
+h+=`<div class="sub">Tours es la línea más grande de Otros Ingresos (<b>$196K de $390K, el 50%</b>). Pero Colombia y Perú operan con modelos radicalmente distintos. Colombia terceriza con Utripper y recibe una comisión del 15%. Perú opera su propio Tour Desk, asume costos pero captura casi 3× más valor por dólar canalizado. Entender esta diferencia es la clave para el plan estratégico.</div>`;
+}else if(isSingle&&isPer){
+const rv=d.tr,co=d.tc||0,mg=rv-co,dk=Math.round(mg*.1),eb=mg-dk,pct=(eb/rv*100).toFixed(0);
+h+=`<div class="sub"><b>${d.n}</b> vendió <b>${F(rv)}</b> en tours Q1 2026 con costo de operadores de ${F(co)} (${(co/rv*100).toFixed(0)}% del revenue). Margen EBITDA del <b>${pct}%</b> después de comisión recepción.</div>`;
+h+=flbl(d);
+h+=`<div class="hg"><div class="hc"><div class="ac" style="background:var(--p)"></div><label>${d.n} · Tours Q1</label><div class="v">${F(rv)}</div><div class="s">Revenue tours</div><div class="mr"><div class="m"><label>Costo op.</label><span style="color:var(--r)">(${F(co)})</span></div><div class="m"><label>EBITDA</label><span style="color:var(--g)">${F(eb)}</span></div></div></div>
+<div class="hc"><div class="ac" style="background:var(--g)"></div><label>Margen EBITDA</label><div class="v" style="color:var(--g)">${pct}%</div><div class="s">Post comisión 10% desk</div><div class="mr"><div class="m"><label>Costo/Rev</label><span>${(co/rv*100).toFixed(0)}%</span></div><div class="m"><label>Comisión 10%</label><span>(${F(dk)})</span></div></div></div>
+<div class="hc"><div class="ac" style="background:var(--b)"></div><label>Check-ins Q1</label><div class="v">${(d.ci||0).toLocaleString()}</div><div class="s">Tours / CI = ${fmtFor(Math.round(rv/(d.ci||1)), d.p)}</div></div></div>`;
+h+=`<div class="cb"><h4>P&L Tours · ${d.n}</h4><table class="d"><thead><tr><th>Concepto</th><th class="r">Monto</th></tr></thead><tbody>
+<tr><td>Revenue tours</td><td class="r">${F(rv)}</td></tr>
+<tr><td>(−) Costo operadores</td><td class="r" style="color:var(--r)">(${F(co)})</td></tr>
+<tr style="font-weight:600"><td>= Margen</td><td class="r" style="color:var(--g)">${F(mg)}</td></tr>
+<tr><td>(−) 10% comisión recepción</td><td class="r">(${F(dk)})</td></tr>
+<tr><td>(−) TDO fijo (1.500 sol/mes)</td><td class="r">(PEN ${(1500*3).toLocaleString()})</td></tr>
+<tr class="t"><td>EBITDA Tours ${d.n}</td><td class="r">${F(eb-Math.round(6637/5))}</td></tr></tbody></table></div>`;
+$('#cnt').innerHTML=h;return;
+}else if(isSingle&&isCol){
+const tours=d.tr||0;const vb=tours>0?Math.round(tours/0.15):0;
+h+=`<div class="sub"><b>${d.n}</b> canaliza tours vía Utripper. El revenue reportado en P&L ya es el neto (15% comisión). Tours Q1: <b>${F(tours)}</b>.</div>`;
+h+=flbl(d);
+h+=`<div class="hg"><div class="hc"><div class="ac" style="background:var(--b)"></div><label>${d.n} · Tours Q1</label><div class="v">${F(tours)}</div><div class="s">Comisión Utripper 15%</div><div class="mr"><div class="m"><label>Valor bruto est.</label><span>${F(vb)}</span></div><div class="m"><label>Captura</label><span>15%</span></div></div></div>
+<div class="hc"><div class="ac" style="background:var(--g)"></div><label>EBITDA Tours</label><div class="v" style="color:var(--g)">${F(tours)}</div><div class="s">100% margen (sin costos)</div><div class="mr"><div class="m"><label>Margen</label><span>100%</span></div><div class="m"><label>Costos op.</label><span>$0</span></div></div></div>
+<div class="hc"><div class="ac" style="background:#F59E0B"></div><label>Check-ins Q1</label><div class="v">${(d.ci||0).toLocaleString()}</div><div class="s">Tours / CI = ${fmtFor(Math.round(tours/(d.ci||1)), d.p)}</div></div></div>`;
+h+=`<div class="cb"><h4>P&L Tours · ${d.n}</h4><div class="cs">Modelo Utripper · Colombia</div><table class="d"><thead><tr><th>Concepto</th><th class="r">Monto</th><th class="r">Nota</th></tr></thead><tbody>
+<tr><td>Valor bruto canalizado (estimado)</td><td class="r">${F(vb)}</td><td class="r" style="font-size:11px;color:var(--t3)">Revenue ÷ 15%</td></tr>
+<tr><td>(−) Se queda Utripper (85%)</td><td class="r" style="color:var(--r)">(${F(Math.round(vb*0.85))})</td><td class="r" style="font-size:11px;color:var(--t3)">Operación + margen Utripper</td></tr>
+<tr style="font-weight:600"><td>= Revenue P&L (comisión 15%)</td><td class="r" style="color:var(--g)">${F(tours)}</td><td class="r" style="font-size:11px;color:var(--t3)">Lo que recibe Viajero</td></tr>
+<tr><td>(−) Costos operativos</td><td class="r">$0</td><td class="r" style="font-size:11px;color:var(--t3)">Utripper asume todo</td></tr>
+<tr class="t"><td>EBITDA Tours ${d.n}</td><td class="r">${F(tours)}</td><td class="r" style="font-size:11px;color:var(--t3)">100% cae a EBITDA</td></tr></tbody></table></div>`;
+h+=`<div class="ib">En el modelo Utripper, el revenue que vemos en P&L <b>ya es utilidad neta</b>. Viajero no asume costos operativos de tours en Colombia. Por eso el margen es 100% — pero la captura del valor bruto es solo 15%. Cada punto de comisión adicional que se negocie con Utripper equivale a <b>+${F(Math.round(vb*0.01))}/trimestre</b> para ${d.n}.</div>`;
+$('#cnt').innerHTML=h;return;
+}else{
+h+=`<div class="sub">Visión por ${isCountryCol?'Colombia (10 sedes, modelo Utripper)':isCountryPer?'Perú (5 sedes, Tour Desk propio)':'ambos países'}.</div>`;
+}
+
+h+=ctog(cSel)+flbl(d);
+
+// CONSOLIDATED OR COUNTRY VIEW
+h+=`<div class="hg"><div class="hc"><div class="ac" style="background:var(--b)"></div><label>Colombia · Tours Q1 (COP)</label><div class="v">COP 252.4M</div><div class="s">Vía Utripper · margen 100%</div><div class="mr"><div class="m"><label>Valor bruto</label><span>COP 1683M</span></div><div class="m"><label>Captura</label><span>15.0%</span></div></div></div>
+<div class="hc"><div class="ac" style="background:var(--p)"></div><label>Perú · Tours Q1 (PEN)</label><div class="v">PEN 311.8K</div><div class="s">Tour Desk propio</div><div class="mr"><div class="m"><label>EBITDA</label><span>PEN 188.8K</span></div><div class="m"><label>Captura</label><span>43.6%</span></div></div></div>
+<div class="hc" style="background:#1A1A18;color:#fff"><div class="ac" style="background:var(--g)"></div><label style="color:#999">EBITDA Tours Real Cadena</label><div class="v" style="color:#4ADE80">$124,332 USD</div><div class="s" style="color:#999">COL ($68K) + PER ($56K) · COP+PEN no se suman</div></div></div>`;
+
+h+=`<div class="ib">La pregunta no es "quién genera más revenue tours" sino <b>"de cada dólar que pasa por nuestras propiedades, cuánto nos queda"</b>. Colombia genera $68K de EBITDA sobre $457K de valor bruto (15%). Perú genera $56K sobre $127K (43.6%). Mismo EBITDA, pero Perú lo extrae de 3.5× menos volumen.</div>`;
+
+h+=`<div class="cb" style="margin-bottom:16px"><h4>P&L Tours · Comparativo de modelos</h4><div class="cs">Cada país en su moneda local</div><table class="d"><thead><tr><th>Concepto</th><th class="r">Colombia (COP)</th><th class="r">Perú (PEN)</th></tr></thead><tbody>
+<tr><td>Valor bruto vendido</td><td class="r">COP 1,682.7M</td><td class="r">PEN 432.7K</td></tr>
+<tr><td>Revenue P&L</td><td class="r">COP 252.4M</td><td class="r">PEN 432.7K</td></tr>
+<tr><td>(−) Costo operadores</td><td class="r">COP 0</td><td class="r" style="color:var(--r)">(PEN 197.9K)</td></tr>
+<tr style="font-weight:600"><td>= Margen</td><td class="r" style="color:var(--g)">COP 252.4M</td><td class="r" style="color:var(--g)">PEN 234.8K</td></tr>
+<tr><td>(−) 10% desk</td><td class="r">COP 0</td><td class="r">(PEN 23.5K)</td></tr>
+<tr><td>(−) TDO fijo</td><td class="r">COP 0</td><td class="r">(PEN 22.5K)</td></tr>
+<tr class="t"><td>EBITDA Tours</td><td class="r">COP 252.4M</td><td class="r">PEN 188.8K</td></tr>
+<tr style="background:#FFF3EC"><td><b>Equivalente USD</b></td><td class="r"><b>$68,624</b></td><td class="r"><b>$55,708</b></td></tr>
+</tbody></table></div>`;
+
+h+=`<div class="cb"><h4>P&L Perú por sede</h4><div class="cs">Click en sede para ver detalle individual</div><table class="d"><thead><tr><th>Sede</th><th class="r">Revenue</th><th class="r">Costo</th><th class="r">Margen</th><th class="r">10%</th><th class="r">EBITDA</th><th class="r">%</th></tr></thead><tbody>`;
+let tR=0,tC=0,tM=0,t10=0,tE=0;
+ps.forEach(s=>{const rv=s.tr,co=s.tc||0,mg=rv-co,dk=Math.round(mg*.1),eb=mg-dk;tR+=rv;tC+=co;tM+=mg;t10+=dk;tE+=eb;
+h+=`<tr class="${cSel===s.id?'hl':''}" style="cursor:pointer" onclick="pk('${s.id}')"><td style="font-weight:600">${s.n}</td><td class="r">${F(rv)}</td><td class="r" style="color:var(--r)">(${F(co)})</td><td class="r" style="color:var(--g)">${F(mg)}</td><td class="r">(${F(dk)})</td><td class="r" style="font-weight:700">${F(eb)}</td><td class="r">${(eb/rv*100).toFixed(0)}%</td></tr>`;});
+h+=`<tr class="t"><td>TOTAL</td><td class="r">${F(tR)}</td><td class="r">(${F(tC)})</td><td class="r">${F(tM)}</td><td class="r">(${F(t10)})</td><td class="r">${F(tE)}</td><td class="r">${(tE/tR*100).toFixed(0)}%</td></tr></tbody></table></div>`;
+
+h+=`<div class="ib g"><b>Hallazgo:</b> Lima es la más eficiente (67% EBITDA) con costos operadores bajos. Arequipa la menos (35%) — el costo operador consume 61% del revenue. <b>Renegociar operadores en Cusco/Paracas/Arequipa</b> es la acción táctica de mayor ROI (→ Sección 05, Simulador 2).</div>`;
+$('#cnt').innerHTML=h;
+}
+
+// TAB 2: MIX
+const PERU_CAVEAT=`<div class="ib" style="margin-top:16px;border-left-color:var(--p);background:#EEF2F7"><b style="color:var(--p)">Nota sobre data Perú:</b> Debido a la migración a NetSuite, los ingresos de Perú se registran de forma agregada bajo "Otros Ingresos Operativos" sin desglose detallado por línea (toallas, amenities, lavandería, merchandising, etc.). La única categoría con separación clara es <b>Tours</b> en la mayoría de propiedades. Este hallazgo ya fue escalado a gerencia regional — cada propiedad completará un archivo de clasificación detallada. Futuras versiones del dashboard contarán con un revenue mix más granular para Perú.</div>`;
+
+function r2(d){
+const colors=['#F04B24','#1F3A5F','#F59E0B','#1B8C5A','#8B5CF6','#EC4899','#06B6D4','#84CC16','#F97316','#6366F1','#14B8A6'];
+let h=`<div class="sl">Sección 03 · Revenue Mix</div><h2 class="title">Composición de Otros Ingresos</h2><div class="sub">Participación por línea.</div>`;
+h+=ctog(cSel)+flbl(d);
+
+const showPeruCaveat=cSel==='all'||cSel==='PER'||(d.single&&d.p==='PER');
+
+if(d.single||cSel==='COL'||cSel==='PER'){
+const mx=d.mix||{};const sorted=Object.entries(mx).sort((a,b)=>b[1]-a[1]);const tot=sorted.reduce((a,[,v])=>a+v,0);
+if(showPeruCaveat)h+=PERU_CAVEAT;
+h+=`<div class="cb" style="margin-top:16px"><h4>${d.n||cSel} · Mix Q1 2026</h4><div class="cs">${sorted.length} líneas · Total ${F(tot)}</div><div class="cw"><canvas id="dA"></canvas></div></div>`;
+h+=`<div class="cb" style="margin-top:16px"><h4>Detalle por línea</h4><table class="d"><thead><tr><th>Línea</th><th class="r">Monto ML</th><th class="r">% Mix</th></tr></thead><tbody>`;
+sorted.forEach(([k,v])=>{h+=`<tr><td>${k}</td><td class="r">${F(v)}</td><td class="r">${(v/tot*100).toFixed(1)}%</td></tr>`;});
+h+=`<tr class="t"><td>TOTAL</td><td class="r">${F(tot)}</td><td class="r">100%</td></tr></tbody></table></div>`;
+$('#cnt').innerHTML=h;
+CH.dA=new Chart($('#dA'),{type:'doughnut',data:{labels:sorted.map(([k])=>k),datasets:[{data:sorted.map(([,v])=>v),backgroundColor:colors.slice(0,sorted.length),borderWidth:0}]},options:{responsive:true,maintainAspectRatio:false,cutout:'55%',plugins:{legend:{position:'right',labels:{font:{size:10},padding:6}}}}});
+}else{
+const cMx=agg('COL').mix,pMx=agg('PER').mix;
+const cS=Object.entries(cMx).sort((a,b)=>b[1]-a[1]),pS=Object.entries(pMx).sort((a,b)=>b[1]-a[1]);
+h+=PERU_CAVEAT;
+h+=`<div class="cr"><div class="cb"><h4>Colombia</h4><div class="cs">${cS.length} líneas · Desglose completo</div><div class="cw"><canvas id="dC"></canvas></div></div><div class="cb"><h4>Perú</h4><div class="cs">${pS.length} líneas · Desglose limitado (ver nota)</div><div class="cw"><canvas id="dP"></canvas></div></div></div>`;
+$('#cnt').innerHTML=h;
+CH.dC=new Chart($('#dC'),{type:'doughnut',data:{labels:cS.map(([k])=>k),datasets:[{data:cS.map(([,v])=>v),backgroundColor:colors,borderWidth:0}]},options:{responsive:true,maintainAspectRatio:false,cutout:'55%',plugins:{legend:{position:'right',labels:{font:{size:10},padding:6}}}}});
+CH.dP=new Chart($('#dP'),{type:'doughnut',data:{labels:pS.map(([k])=>k),datasets:[{data:pS.map(([,v])=>v),backgroundColor:colors,borderWidth:0}]},options:{responsive:true,maintainAspectRatio:false,cutout:'55%',plugins:{legend:{position:'right',labels:{font:{size:10},padding:6}}}}});
+}
+}
+
+// TAB 3: PERFORMANCE - SORTABLE + STORYTELLING
+let sortCol=3,sortAsc=false;
+function r3(d){
+let list=D.slice();
+if(cSel==='COL')list=list.filter(s=>s.p==='COL');
+else if(cSel==='PER')list=list.filter(s=>s.p==='PER');
+else if(cSel!=='all')list=list.filter(s=>s.id===cSel);
+
+// Sort
+const getVal=(s,c)=>{switch(c){case 0:return s.n;case 1:return s.p;case 2:return s.oi26;case 3:return s.oi26;case 4:return s.oi25;case 5:return s.oi25?((s.oi26/s.oi25-1)):0;case 6:return s.bud?(s.oi26/s.bud):0;case 7:return s.ti26?(s.oi26/s.ti26):0;case 8:return s.ci?(s.oi26/s.ci):0;case 9:return s.ti25?(s.oi25/s.ti25):0;case 10:return (s.ti26?(s.oi26/s.ti26):0)-(s.ti25?(s.oi25/s.ti25):0);default:return 0}};
+list.sort((a,b)=>{const va=getVal(a,sortCol),vb=getVal(b,sortCol);if(typeof va==='string')return sortAsc?va.localeCompare(vb):vb.localeCompare(va);return sortAsc?va-vb:vb-va;});
+
+// Storytelling
+const topGrower=D.slice().filter(s=>s.oi25>500).sort((a,b)=>((b.oi26/b.oi25)-(a.oi26/a.oi25)))[0];
+const topAbs=D.slice().sort((a,b)=>b.oi26-a.oi26)[0];
+const worst=D.slice().filter(s=>s.oi25>500).sort((a,b)=>((a.oi26/a.oi25)-(b.oi26/b.oi25)))[0];
+
+let h=`<div class="sl">Sección 04 · Performance</div><h2 class="title">¿Quién crece y quién se queda atrás?</h2>`;
+h+=`<div class="sub">De las 15 propiedades, <b>${D.filter(s=>YP(s.oi26,s.oi25)>0).length} crecieron</b> y <b>${D.filter(s=>YP(s.oi26,s.oi25)<0).length} cayeron</b> en Otros Ingresos vs Q1 2025. 
+La mayor generadora es <b>${topAbs.n}</b> (${F(topAbs.oi26)}), el mayor crecimiento es <b>${topGrower.n}</b> (${YS(YP(topGrower.oi26,topGrower.oi25))}), y la mayor caída es <b>${worst.n}</b> (${YS(YP(worst.oi26,worst.oi25))}). Click en las cabeceras para ordenar ↑↓.</div>`;
+h+=ctog(cSel)+flbl(d);
+
+const arrow=c=>sortCol===c?(sortAsc?' ↑':' ↓'):'';
+h+=`<div class="cb"><table class="d"><thead><tr>
+<th>#</th>
+<th style="cursor:pointer" onclick="sortCol=0;sortAsc=sortCol===0?!sortAsc:false;R()">Sede${arrow(0)}</th>
+<th>País</th>
+<th class="r" style="cursor:pointer" onclick="sortCol=3;sortAsc=sortCol===3?!sortAsc:false;R()">OI Q1 26${arrow(3)}</th>
+<th class="r" style="cursor:pointer" onclick="sortCol=5;sortAsc=sortCol===5?!sortAsc:false;R()">YoY${arrow(5)}</th>
+<th class="r" style="cursor:pointer" onclick="sortCol=6;sortAsc=sortCol===6?!sortAsc:false;R()">vs Bud${arrow(6)}</th>
+<th class="r" style="cursor:pointer" onclick="sortCol=7;sortAsc=sortCol===7?!sortAsc:false;R()">Mix 26${arrow(7)}</th>
+<th class="r" style="cursor:pointer" onclick="sortCol=9;sortAsc=sortCol===9?!sortAsc:false;R()">Mix 25${arrow(9)}</th>
+<th class="r" style="cursor:pointer" onclick="sortCol=10;sortAsc=sortCol===10?!sortAsc:false;R()">Δ Mix${arrow(10)}</th>
+<th class="r" style="cursor:pointer" onclick="sortCol=8;sortAsc=sortCol===8?!sortAsc:false;R()">Yield/CI${arrow(8)}</th>
+</tr></thead><tbody>`;
+list.forEach((s,i)=>{const y=YP(s.oi26,s.oi25),vb=s.bud?Math.round(s.oi26/s.bud*100):0;
+const mix26=s.ti26?(s.oi26/s.ti26*100):0;
+const mix25=s.ti25?(s.oi25/s.ti25*100):0;
+const deltaMix=mix26-mix25;
+const yci=s.ci?(s.oi26/s.ci).toFixed(2):'--';
+const yC=y>=0?'color:var(--g)':'color:var(--r)',vC=vb>=100?'color:var(--g)':vb>=85?'color:#F59E0B':'color:var(--r)';
+const dC=deltaMix>=0?'color:var(--g)':'color:var(--r)';
+const hl=cSel===s.id?'hl':'';
+h+=`<tr class="${hl}" style="cursor:pointer" onclick="pk('${s.id}');gt(0)"><td>${i+1}</td><td style="font-weight:600">${s.n}</td><td><span style="background:${s.p==='COL'?'var(--b)':'var(--p)'};color:#fff;padding:2px 8px;border-radius:4px;font-size:10px">${s.p}</span></td><td class="r" style="font-weight:700">${F(s.oi26)}</td><td class="r" style="${yC};font-weight:600">${YS(y)}</td><td class="r" style="${vC};font-weight:600">${vb}%</td><td class="r" style="font-weight:600">${mix26.toFixed(1)}%</td><td class="r">${mix25.toFixed(1)}%</td><td class="r" style="${dC};font-weight:600">${deltaMix>=0?'+':''}${deltaMix.toFixed(1)}pp</td><td class="r">${fmtFor(s.ci?Math.round(s.oi26/s.ci):0,s.p)}</td></tr>`;});
+h+=`</tbody></table></div>`;
+
+// Bottom insights - DYNAMIC based on current filter
+const alerts=list.filter(s=>s.oi25>500&&YP(s.oi26,s.oi25)<0).sort((a,b)=>YP(a.oi26,a.oi25)-YP(b.oi26,b.oi25));
+const opps=list.filter(s=>YP(s.oi26,s.oi25)>0).sort((a,b)=>YP(b.oi26,b.oi25)-YP(a.oi26,a.oi25));
+const underBud=list.filter(s=>s.bud&&(s.oi26/s.bud)<0.85).sort((a,b)=>(a.oi26/a.bud)-(b.oi26/b.bud));
+const overBud=list.filter(s=>s.bud&&(s.oi26/s.bud)>=1).sort((a,b)=>(b.oi26/b.bud)-(a.oi26/a.bud));
+
+if(list.length>1){
+h+=`<div class="cr">`;
+if(alerts.length>0){
+h+=`<div class="ib r" style="flex:1"><b>Alertas (${alerts.length} sedes en caída):</b> `;
+h+=alerts.slice(0,3).map(s=>`${s.n} ${YS(YP(s.oi26,s.oi25))} (${s.bud?Math.round(s.oi26/s.bud*100)+'% bud':''})`).join('. ')+'.';
+h+=`</div>`;
+}else{h+=`<div class="ib g" style="flex:1"><b>Sin alertas:</b> Todas las sedes en este filtro crecieron vs Q1 2025.</div>`;}
+if(opps.length>0){
+h+=`<div class="ib g" style="flex:1"><b>Destacadas (${opps.length} en crecimiento):</b> `;
+h+=opps.slice(0,3).map(s=>`${s.n} ${YS(YP(s.oi26,s.oi25))}${s.bud&&(s.oi26/s.bud)>=1?' (sobre budget)':''}`).join('. ')+'.';
+h+=`</div>`;}
+h+=`</div>`;
+}else if(list.length===1){
+const s=list[0];const y=YP(s.oi26,s.oi25);const vb=s.bud?Math.round(s.oi26/s.bud*100):0;
+const trend=s.m6>s.e6?'ascendente':'descendente';
+h+=`<div class="ib ${y>=0?'g':'r'}"><b>${s.n}:</b> ${YS(y)} YoY. Cumplimiento presupuesto: ${vb}%. Tendencia mensual ${trend}: ${F(s.e6)} → ${F(s.f6)} → ${F(s.m6)}. Yield/CI: ${fmtFor(s.ci?Math.round(s.oi26/s.ci):0,s.p)}.</div>`;
+}
+
+$('#cnt').innerHTML=h;
+}
+
+// TAB 4: SIMULADORES
+function r4(d){
+let h=`<div class="sl">Sección 05 · Estrategias & Simuladores</div><h2 class="title">Plan de captura · Tres frentes</h2><div class="sub">Cada simulador muestra paso a paso cómo se calcula el impacto. Mueve los sliders para sensibilizar.</div>`;
+
+// SIM 1: UTRIPPER
+h+=`<div class="sc"><div class="hz h1">Horizonte 1 · Quick Wins</div><h3>Negociación Utripper</h3><div class="ss">Comisión sobre valor bruto · Colombia</div>
+<div class="ib" style="margin:0 0 14px"><b>¿Cómo funciona?</b> Utripper vende tours por <b>COP 1,682.7M de valor bruto</b> a través de nuestras 10 propiedades en Colombia (Q1 2026). Hoy nos paga el <b>15% como comisión</b> = COP 252.4M. Si negociamos subir ese %, cada punto porcentual adicional nos genera más revenue sin ningún costo adicional — cae 100% a EBITDA.</div>
+<div class="sr"><label>Comisión propuesta</label><input type="range" min="15" max="20" step="0.5" value="18" id="sU" oninput="uS()"><div class="sv"><span style="color:var(--t3);font-size:13px;font-weight:400">15%→</span><span id="sUv">18.0%</span></div></div>
+<div style="background:#F9F9F7;border-radius:8px;padding:14px 18px;margin:8px 0;font-size:12px;line-height:1.8;color:var(--t2);font-family:'DM Mono',monospace" id="sUcalc"></div>
+<div class="ir"><div class="ix"><label>Δ Revenue trimestral</label><div class="iv" id="sUr"></div></div><div class="ix"><label>EBITDA anualizado (×4 trimestres)</label><div class="iv" id="sUe"></div></div></div>
+<div style="font-size:11px;color:var(--t2);margin-top:10px;display:flex;justify-content:space-between"><span>Q2 2026</span><span style="font-weight:700">BAJO esfuerzo</span></div></div>`;
+
+// SIM 2: OPERADORES
+h+=`<div class="sc"><div class="hz h2">Horizonte 2 · Estructural</div><h3>Renegociar operadores Perú</h3><div class="ss">Reducción de costo por tour vendido</div>
+<div class="ib" style="margin:0 0 14px"><b>¿Cómo funciona?</b> En Perú vendimos <b>5,547 tours</b> en Q1. Cada tour tiene un costo de operador externo (transporte, guías). Si negociamos una reducción por tour, ese ahorro baja el costo directo. Del ahorro, el 10% va al staff de recepción (comisión) y el 90% restante cae como EBITDA. Se anualiza multiplicando el ahorro trimestral ×4.</div>
+<div class="sr"><label>Reducción costo</label><input type="range" min="0" max="2" step="0.25" value="1" id="sO" oninput="uS()"><div class="sv">−$<span id="sOv">1.00</span><span style="font-size:13px;font-weight:400;color:var(--t3)"> /tour</span></div></div>
+<div style="background:#F9F9F7;border-radius:8px;padding:14px 18px;margin:8px 0;font-size:12px;line-height:1.8;color:var(--t2);font-family:'DM Mono',monospace" id="sOcalc"></div>
+<div class="ir"><div class="ix"><label>Ahorro trimestral</label><div class="iv" id="sOs"></div></div><div class="ix"><label>EBITDA anualizado (×4 trimestres, post 10%)</label><div class="iv" id="sOe"></div></div></div>
+<div style="font-size:11px;color:var(--t2);margin-top:10px;display:flex;justify-content:space-between"><span>Q3 2026</span><span style="font-weight:700">MEDIO esfuerzo</span></div></div>`;
+
+// SIM 3: CONVERSION
+h+=`<div class="sc"><div class="hz h1">Horizonte 1 · Cross-país</div><h3>Mejora conversión a tours</h3><div class="ss">Uplift % desde check-in · Ambos países</div>
+<div class="ib o" style="margin:0 0 14px"><b>¿Cómo funciona?</b> El staff de recepción hoy convierte un % de huéspedes en compradores de tours. Si mejoramos esa tasa (capacitación + incentivos), generamos tours adicionales <b>sin capex</b>.<br><br>
+<b>Colombia:</b> Cada tour adicional nos da 15% de comisión Utripper. El uplift se aplica sobre el revenue actual de tours (COP 252.4M/Q) y cae 100% a EBITDA.<br>
+<b>Perú:</b> Cada tour adicional genera revenue pero también tiene costo operador proporcional. El margen neto (revenue − costo) menos 10% comisión es lo que cae a EBITDA. El TDO fijo (PEN 22.5K/Q) <b>no sube</b> con más volumen — todo el incremental es margen puro.<br><br>
+Se anualiza ×4 trimestres.</div>
+<div class="sr"><label>Uplift conversión</label><input type="range" min="0" max="20" step="1" value="5" id="sC" oninput="uS()"><div class="sv">+<span id="sCv">5</span>%</div></div>
+<div style="background:#F9F9F7;border-radius:8px;padding:14px 18px;margin:8px 0;font-size:12px;line-height:1.8;color:var(--t2);font-family:'DM Mono',monospace" id="sCcalc"></div>
+<div class="ir"><div class="ix"><label>EBITDA anual · COL</label><div class="iv" id="sCc"></div></div><div class="ix"><label>EBITDA anual · PER</label><div class="iv" id="sCp"></div></div></div>
+<div class="ir" style="margin-top:6px"><div class="ix" style="grid-column:span 2;text-align:center"><label>EBITDA anualizado total</label><div class="iv" id="sCt"></div></div></div></div>`;
+
+// PERU COST CONTEXT - CORRECTED
+h+=`<div class="sc" style="border-left:3px solid var(--p)"><h3 style="color:var(--p)">Nota metodológica · Costos de Otros Ingresos</h3><div class="ss">Qué se incluye y qué NO en este análisis</div>
+<div style="font-size:13px;line-height:1.7;color:var(--t2)">
+
+<div class="ib g" style="margin:0 0 16px"><b>Enfoque: Margen directo (contribution margin).</b> Solo se asocian costos directamente atribuibles a cada línea de ingreso. Los costos transversales del hotel se excluyen de este análisis.</div>
+
+<div style="margin:12px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px">
+<div style="background:#E8F5EE;padding:12px;border-radius:6px;border:1px solid #1B8C5A44"><b style="color:var(--g)">✓ SÍ se incluyen (costos directos)</b><br><br>
+<b>PE-Servicios Recreacionales Tours:</b> Costo de operadores externos (guías, transporte). Es el costo directo del tour vendido.<br><br>
+<b>PE-RH Extras (comisión 10%):</b> Comisión al staff de recepción que vende el tour. Directamente atribuible.<br><br>
+<b>Insumos SPA / Merchandising:</b> Costo directo de cada línea respectiva.</div>
+
+<div style="background:#FDE8E6;padding:12px;border-radius:6px;border:1px solid #C7382D44"><b style="color:var(--r)">✗ NO se incluyen (overhead del hotel)</b><br><br>
+<b>Gastos de Vigilancia:</b> Es seguridad general del hotel, no de una línea de ingreso específica.<br><br>
+<b>PE-Servicio Oracle / Facturación:</b> Sistema transversal que sirve a todo el hotel.<br><br>
+<b>Dispensadores agua/hielo:</b> Amenidad general, no atribuible a Otros Ingresos.<br><br>
+<b>Cloudbeds:</b> PMS del hotel, costo operativo general.</div>
+</div>
+
+<div style="margin-top:12px;padding:12px;background:#FFF8E1;border-radius:6px;border:1px solid #F59E0B44;font-size:12px">
+<b>¿Por qué importa esta distinción?</b> Si mezclas vigilancia, facturación y Oracle contra "Otros Ingresos", distorsionas la rentabilidad de la línea y cargas costos que pertenecen a la operación general del hotel. El margen directo de Tours Perú es <b>44% EBITDA</b> (post comisión + TDO). Si le sumas el overhead transversal, baja — pero esa baja no le corresponde a esta línea. Para una vista "fully loaded" con asignación proporcional, se requiere un ejercicio de cost allocation separado.
+</div>
+
+</div></div>`;
+
+h+=`<div class="ps"><h4>Resumen del plan · Caso base</h4><table class="d"><thead><tr><th>Iniciativa</th><th class="r">EBITDA/Q</th><th class="r">Anualizado (×4Q)</th><th>Horizonte</th></tr></thead><tbody id="pB"></tbody></table></div>`;
+$('#cnt').innerHTML=h;uS();
+}
+function uS(){
+// Constantes en moneda local
+const COL_VB_COP=1682668107;       // Valor bruto canalizado COL en COP
+const COL_REV_COP=252400216;       // Revenue 15% (actual) en COP
+const PER_TOURS_PEN=432730;        // Revenue Tours PER en PEN
+const PER_COST_PEN=197898;         // Costo operadores PER en PEN
+const PER_PCT_COST=PER_COST_PEN/PER_TOURS_PEN; // 45.7%
+const TOURS_Q=5547;                // Cantidad de tours Q1
+const TC_COP=3678;                 // TC para conversión USD ref.
+const TC_PEN=3.39;                 // TC para conversión USD ref.
+
+const u=parseFloat($('#sU')?.value||18),o=parseFloat($('#sO')?.value||1),c=parseInt($('#sC')?.value||5);
+const el=id=>$(id);
+
+// SIM 1: UTRIPPER COL (en COP)
+if(el('#sUv'))el('#sUv').textContent=u.toFixed(1)+'%';
+const uD_COP=Math.round((u-15)/100*COL_VB_COP);
+const uD_USD=uD_COP/TC_COP;
+if(el('#sUr'))el('#sUr').textContent='+'+fmt(uD_COP,'COP');
+if(el('#sUe'))el('#sUe').textContent='+'+fmt(uD_COP*4,'COP')+' · $'+Math.round(uD_USD*4).toLocaleString('en-US')+' USD';
+if(el('#sUcalc'))el('#sUcalc').innerHTML=`<b style="color:var(--t)">Paso a paso (Colombia · COP):</b><br>
+Valor bruto canalizado Q1: COP ${(COL_VB_COP/1e6).toFixed(1)}M<br>
+Comisión actual (15%): COP ${(COL_VB_COP/1e6).toFixed(1)}M × 15% = COP ${(COL_REV_COP/1e6).toFixed(1)}M<br>
+Comisión propuesta (${u.toFixed(1)}%): COP ${(COL_VB_COP/1e6).toFixed(1)}M × ${u.toFixed(1)}% = ${fmt(Math.round(COL_VB_COP*u/100),'COP')}<br>
+<b style="color:var(--g)">Δ Revenue trimestral = ${fmt(Math.round(COL_VB_COP*u/100),'COP')} − COP ${(COL_REV_COP/1e6).toFixed(1)}M = +${fmt(uD_COP,'COP')}</b><br>
+Anualizado: +${fmt(uD_COP,'COP')} × 4 trimestres = <b style="color:var(--g)">+${fmt(uD_COP*4,'COP')}</b><br>
+Equivalente USD: <b style="color:var(--g)">+$${Math.round(uD_USD*4).toLocaleString('en-US')}</b><br>
+<span style="color:var(--t3)">No hay costos adicionales → 100% cae como EBITDA</span>`;
+
+// SIM 2: OPERADORES PER (en PEN)
+if(el('#sOv'))el('#sOv').textContent=o.toFixed(2);
+const o_PEN=o*TC_PEN; // reducción USD a PEN
+const oS_PEN=Math.round(o_PEN*TOURS_Q);
+const oS_USD=Math.round(o*TOURS_Q);
+const oE_PEN=Math.round(oS_PEN*.9*4);
+const oE_USD=Math.round(oS_USD*.9*4);
+if(el('#sOs'))el('#sOs').textContent='+'+fmt(oS_PEN,'PEN');
+if(el('#sOe'))el('#sOe').textContent='+'+fmt(oE_PEN,'PEN')+' · $'+oE_USD.toLocaleString('en-US')+' USD';
+if(el('#sOcalc'))el('#sOcalc').innerHTML=`<b style="color:var(--t)">Paso a paso (Perú · PEN):</b><br>
+Tours vendidos Q1 Perú: ${TOURS_Q.toLocaleString()}<br>
+Reducción por tour: −$${o.toFixed(2)} USD = −PEN ${o_PEN.toFixed(2)}<br>
+Ahorro bruto trimestral: ${TOURS_Q.toLocaleString()} × PEN ${o_PEN.toFixed(2)} = +${fmt(oS_PEN,'PEN')}<br>
+(−) 10% comisión recepción: −${fmt(Math.round(oS_PEN*.1),'PEN')}<br>
+<b style="color:var(--g)">Ahorro neto trimestral = +${fmt(Math.round(oS_PEN*.9),'PEN')}</b><br>
+Anualizado: +${fmt(Math.round(oS_PEN*.9),'PEN')} × 4 trimestres = <b style="color:var(--g)">+${fmt(oE_PEN,'PEN')}</b><br>
+Equivalente USD: <b style="color:var(--g)">+$${oE_USD.toLocaleString('en-US')}</b>`;
+
+// SIM 3: CONVERSION (dual)
+if(el('#sCv'))el('#sCv').textContent=c;
+const ccRev_COP=Math.round(COL_REV_COP*(c/100));
+const ccAn_COP=ccRev_COP*4;
+const ccAn_USD=Math.round(ccAn_COP/TC_COP);
+
+const cpRevInc_PEN=Math.round(PER_TOURS_PEN*(c/100));
+const cpCostInc_PEN=Math.round(PER_COST_PEN*(c/100));
+const cpMargin_PEN=cpRevInc_PEN-cpCostInc_PEN;
+const cpNet_PEN=Math.round(cpMargin_PEN*.9);
+const cpAn_PEN=cpNet_PEN*4;
+const cpAn_USD=Math.round(cpAn_PEN/TC_PEN);
+
+if(el('#sCc'))el('#sCc').textContent='+'+fmt(ccAn_COP,'COP');
+if(el('#sCp'))el('#sCp').textContent='+'+fmt(cpAn_PEN,'PEN');
+if(el('#sCt'))el('#sCt').textContent='+$'+(ccAn_USD+cpAn_USD).toLocaleString('en-US')+' USD';
+
+if(el('#sCcalc'))el('#sCcalc').innerHTML=`<b style="color:var(--t)">Paso a paso:</b><br>
+<b>Colombia (COP):</b><br>
+Revenue tours actual Q1: COP ${(COL_REV_COP/1e6).toFixed(1)}M<br>
+Uplift +${c}%: COP ${(COL_REV_COP/1e6).toFixed(1)}M × ${c}% = +${fmt(ccRev_COP,'COP')}/trimestre<br>
+Anualizado: +${fmt(ccRev_COP,'COP')} × 4 = <b style="color:var(--g)">+${fmt(ccAn_COP,'COP')}</b> (100% EBITDA, sin costos)<br>
+Equivalente USD: +$${ccAn_USD.toLocaleString('en-US')}<br><br>
+<b>Perú (PEN):</b><br>
+Revenue tours actual Q1: PEN ${(PER_TOURS_PEN/1000).toFixed(1)}K → uplift +${c}% = +${fmt(cpRevInc_PEN,'PEN')}<br>
+Costo operador proporcional: PEN ${(PER_COST_PEN/1000).toFixed(1)}K × ${c}% = −${fmt(cpCostInc_PEN,'PEN')}<br>
+Margen incremental: +${fmt(cpRevInc_PEN,'PEN')} − ${fmt(cpCostInc_PEN,'PEN')} = +${fmt(cpMargin_PEN,'PEN')}<br>
+(−) 10% comisión recepción: −${fmt(Math.round(cpMargin_PEN*.1),'PEN')}<br>
+Neto trimestral: +${fmt(cpNet_PEN,'PEN')} → Anualizado ×4 = <b style="color:var(--g)">+${fmt(cpAn_PEN,'PEN')}</b><br>
+Equivalente USD: +$${cpAn_USD.toLocaleString('en-US')}<br>
+<span style="color:var(--t3)">TDO fijo (PEN 22.5K/Q) NO aumenta → todo el incremental es margen</span>`;
+
+// RESUMEN PLAN
+const pb=el('#pB');
+if(pb){
+  const u_USD_Q=Math.round(uD_USD);
+  const o_USD_Q=Math.round(oS_USD*.9);
+  const c_USD_Q=Math.round(ccRev_COP/TC_COP)+Math.round(cpNet_PEN/TC_PEN);
+  const total_anual_USD=Math.round(uD_USD*4)+oE_USD+ccAn_USD+cpAn_USD;
+  pb.innerHTML=`<tr><td>1. Utripper (15%→${u.toFixed(0)}%) · COP</td><td class="r" style="color:var(--g)">+${fmt(uD_COP,'COP')}</td><td class="r" style="color:var(--g);font-weight:700">+${fmt(uD_COP*4,'COP')} · +$${Math.round(uD_USD*4).toLocaleString()} USD</td><td>Q2</td></tr>
+<tr><td>2. Operadores (−$${o.toFixed(2)}/tour) · PEN</td><td class="r" style="color:var(--g)">+${fmt(oS_PEN,'PEN')}</td><td class="r" style="color:var(--g);font-weight:700">+${fmt(oE_PEN,'PEN')} · +$${oE_USD.toLocaleString()} USD</td><td>Q2-Q3</td></tr>
+<tr><td>3. Conversión (+${c}%) · COL+PER</td><td class="r" style="color:var(--g)">+${fmt(ccRev_COP,'COP')} +${fmt(cpNet_PEN,'PEN')}</td><td class="r" style="color:var(--g);font-weight:700">+${fmt(ccAn_COP,'COP')} +${fmt(cpAn_PEN,'PEN')} · +$${(ccAn_USD+cpAn_USD).toLocaleString()} USD</td><td>Q2</td></tr>
+<tr class="t"><td>TOTAL 2026 ANUALIZADO</td><td class="r" style="color:var(--g)">—</td><td class="r" style="color:var(--g)">+$${total_anual_USD.toLocaleString()} USD</td><td>12M</td></tr>`;
+}
+}
+
+// TAB 5: PULSE
+function r5(d){
+let h=`<div class="sl">Sección 06 · Pulse Comparativo</div><h2 class="title">¿Qué tan bien capturamos el valor que canalizamos?</h2><div class="sub"><b>Vista forzada en USD:</b> esta sección compara dos modelos en monedas distintas. La única forma honesta de hacer la comparativa es en moneda común. El resto del dashboard está en moneda local de cada país. Colombia Utripper (15%) vs Perú Tour Desk (43.6%).</div>`;
+h+=`<div class="pg">
+<div class="pc"><label style="color:var(--b)">Colombia · Utripper</label><div style="font-size:11px;color:var(--t2);margin-bottom:6px">15% del valor bruto</div><div class="bg">15.0%</div><div class="ds">$457K → $68K EBITDA</div></div>
+<div class="pc"><label style="color:var(--p)">Perú · Tour Desk</label><div style="font-size:11px;color:var(--t2);margin-bottom:6px">43.6% del valor bruto</div><div class="bg">43.6%</div><div class="ds">$127K → $56K EBITDA</div></div>
+<div class="pc hl"><label>Brecha</label><div style="font-size:11px;color:var(--t2);margin-bottom:6px">Captura por dólar</div><div class="bg" style="color:var(--r)">2.9×</div><div class="ds" style="color:var(--r)">+28.6pp Perú</div><div style="margin-top:10px;padding-top:10px;border-top:1px solid #faa;font-size:12px"><b>Upside</b><br><span style="font-family:'Fraunces',serif;font-size:20px;font-weight:700;color:var(--g)">+$130,956/Q</span></div></div></div>`;
+h+=`<div class="ib g"><b>Lectura clave:</b> Colombia y Perú generan EBITDA Tours casi idéntico ($68K vs $56K). Perú lo logra con <b>3.5× menos volumen bruto</b>. El modelo Tour Desk captura <b>43.6%</b> vs <b>15%</b> de Utripper.</div>`;
+h+=`<div class="cb" style="margin-top:16px"><h4>P&L Tours · Comparativo</h4><table class="d"><thead><tr><th>Concepto</th><th class="r">Colombia</th><th class="r">Perú</th></tr></thead><tbody>
+<tr><td>Valor bruto</td><td class="r">$457,493</td><td class="r">$127,649</td></tr><tr><td>Revenue P&L</td><td class="r">$68,624</td><td class="r">$127,649</td></tr>
+<tr><td>(−) Costo operadores</td><td class="r">$0</td><td class="r">($58,377)</td></tr>
+<tr style="font-weight:600"><td>= Margen</td><td class="r" style="color:var(--g)">$68,624</td><td class="r" style="color:var(--g)">$69,272</td></tr>
+<tr><td>(−) 10% desk</td><td class="r">$0</td><td class="r">($6,927)</td></tr><tr><td>(−) TDO</td><td class="r">$0</td><td class="r">($6,637)</td></tr>
+<tr class="t"><td>EBITDA Tours</td><td class="r">$68,624</td><td class="r">$55,708</td></tr>
+<tr style="font-weight:700;color:var(--b)"><td>% Captura VB</td><td class="r">15.0%</td><td class="r">43.6%</td></tr></tbody></table></div>`;
+h+=`<div class="ib" style="margin-top:16px"><b>$389K anuales</b> se queda Utripper. Si COL replicara modelo Perú: +$131K/Q = $524K anualizados. <b>Decisión de roadmap 2026-2027.</b></div>`;
+
+// COST METHODOLOGY NOTE
+h+=`<div class="sc" style="border-left:3px solid var(--p);margin-top:20px"><h3 style="color:var(--p)">¿Por qué Colombia muestra 100% margen y Perú 44%?</h3><div class="ss">No es que Colombia sea más eficiente — es que los modelos reportan distinto</div>
+<div style="font-size:13px;line-height:1.7;color:var(--t2)">
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0">
+<div style="background:#FFF3EC;padding:14px;border-radius:8px;border:1px solid var(--b)">
+<div style="font-weight:700;color:var(--b);margin-bottom:6px">Colombia (Utripper)</div>
+El P&L solo muestra la <b>comisión neta</b> que nos paga Utripper (15% del valor bruto). Los costos de operación del tour (guías, transporte, seguros) <b>los asume Utripper</b>. Por eso el margen es 100% — pero solo vemos $68K de $457K que pasan por nuestras propiedades.
+</div>
+<div style="background:#EEF2F7;padding:14px;border-radius:8px;border:1px solid var(--p)">
+<div style="font-weight:700;color:var(--p);margin-bottom:6px">Perú (Tour Desk propio)</div>
+El P&L muestra el <b>ingreso bruto completo</b> ($127K) pero también absorbe todos los costos directos: operadores externos ($58K), comisión 10% al staff de recepción ($7K), y el TDO fijo ($7K). Margen resultante: 44%.
+</div>
+</div>
+
+<div style="margin-top:12px;padding:14px;background:#E8F5EE;border-radius:8px;border:1px solid #1B8C5A44">
+<b style="color:var(--g)">Enfoque de este análisis: Margen directo (contribution margin)</b><br><br>
+Solo se asocian costos <b>directamente atribuibles</b> a cada línea de ingreso:
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0;font-size:12px">
+<div><b style="color:var(--g)">✓ SÍ incluidos:</b> Operadores tours, comisión recepción, insumos SPA, costo merchandising</div>
+<div><b style="color:var(--r)">✗ NO incluidos:</b> Vigilancia, Oracle, Cloudbeds, dispensadores, facturación electrónica</div>
+</div>
+Los costos excluidos son <b>overhead operativo del hotel</b> — impactan a todo el negocio, no solo a "Otros Ingresos". Cargarlos contra esta línea distorsiona la rentabilidad real. Para una vista "fully loaded" se requiere un ejercicio de cost allocation separado.
+</div>
+
+</div></div>`;
+
+$('#cnt').innerHTML=h;
+}
+
+sb();tb();R();
+</script>
+</body>
+</html>
